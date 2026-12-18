@@ -20,3 +20,11 @@ out/
 # --- Minecraft development runtime ---
 run/
 work/
+
+/src/test/
+/PROJECT_CONTEXT.md
+/TASK_MAP.md
+/.project-id.json
+/PROJECT_MANIFEST.json
+/CHECKSUMS.json
+/PROJECT_INDEX.json

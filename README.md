@@ -41,13 +41,13 @@ Redstone Priority Calculator 是 Minecraft Java Edition 1.20.4 的 Fabric 客戶
 從原始碼建置時, 在專案根目錄執行:
 
 ```powershell
-.\gradlew.bat test build
+.\gradlew.bat remapJar
 ```
 
 Linux 或 macOS 可執行:
 
 ```bash
-./gradlew test build
+bash ./gradlew remapJar
 ```
 
 模組 JAR 會輸出至 `build/libs/`.
@@ -103,13 +103,13 @@ Requirements: Minecraft Java Edition 1.20.4, Fabric Loader, Fabric API, and Java
 To build from source, run this command from the project root:
 
 ```bash
-./gradlew test build
+bash ./gradlew remapJar
 ```
 
 On Windows, run:
 
 ```powershell
-.\gradlew.bat test build
+.\gradlew.bat remapJar
 ```
 
 The mod JAR is written to `build/libs/`.
